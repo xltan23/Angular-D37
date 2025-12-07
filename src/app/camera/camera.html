@@ -1,0 +1,13 @@
+<div>
+    <webcam [width]="400" [height]="400" [trigger]="trigger" (imageCapture)="snapshot($event)"></webcam>
+</div>
+
+<div>
+    <button type="button" (click)="snap()">SNAP!</button>
+</div>
+
+<!-- @for (p of pics; track $index) {
+    <div>
+        <img [src]="p" width="100">
+    </div>
+} -->
